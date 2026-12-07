@@ -88,43 +88,53 @@
   </tr>
 </table>
 
-### Projects
+### Featured Projects
 
-<details>
-<summary><b>TaskFlow</b> &nbsp;·&nbsp; task management with role-based access</summary>
-<br/>
-
-- ADMIN and MEMBER permissions with audit-trail history for multi-tenant access
-- Dockerized API with a CI/CD pipeline that builds images and deploys to AWS EC2
-- Full workflows documented in an interactive [Swagger spec](https://api.aadiltai.com/api/docs/)
-
-**Stack:** TypeScript, Node.js, PostgreSQL, Prisma, Docker, AWS EC2
-**Repos:** [Backend](https://github.com/Aadil-tai/TaskFlow) · [Frontend](https://github.com/Aadil-tai/TaskFlow-Frontend)
-**Live:** [task-flow-frontend-snowy-six.vercel.app](https://task-flow-frontend-snowy-six.vercel.app/login)
-
-</details>
-
-<details>
-<summary><b>GrainFlow India</b> &nbsp;·&nbsp; grain trading marketplace</summary>
-<br/>
-
-- 15-table relational PostgreSQL schema supporting buyer-seller workflows and multi-role access
-- JWT sessions, bcrypt password hashing and middleware route protection
-
-**Stack:** Next.js, TypeScript, PostgreSQL, Prisma, NextAuth.js, Vercel
-**Live:** [graintradingtech.vercel.app](https://graintradingtech.vercel.app)
-
-</details>
-
-<details>
-<summary><b>mini-linkedin</b> &nbsp;·&nbsp; professional networking app</summary>
-<br/>
-
-A LinkedIn-style networking app built in TypeScript.
-
-**Repo:** [mini-linkedin](https://github.com/Aadil-tai/mini-linkedin)
-
-</details>
+<table>
+  <tr>
+    <td>
+      <h3>TaskFlow</h3>
+      <p><i>Multi-tenant task management platform with role-based access</i></p>
+      <ul>
+        <li>ADMIN and MEMBER permissions with audit-trail history</li>
+        <li>Dockerized API with a CI/CD pipeline that builds images and deploys to AWS EC2</li>
+        <li>Every workflow documented in an interactive Swagger spec</li>
+      </ul>
+      <img src="https://skillicons.dev/icons?i=ts,nodejs,postgres,prisma,docker,aws" height="32" alt="TaskFlow stack" />
+      <br/><br/>
+      <a href="https://task-flow-frontend-snowy-six.vercel.app/login"><img src="https://img.shields.io/badge/Live_Demo-D4A056?style=for-the-badge&logo=vercel&logoColor=white" alt="Live demo" /></a>
+      <a href="https://api.aadiltai.com/api/docs/"><img src="https://img.shields.io/badge/API_Docs-85EA2D?style=for-the-badge&logo=swagger&logoColor=black" alt="API docs" /></a>
+      <a href="https://github.com/Aadil-tai/TaskFlow"><img src="https://img.shields.io/badge/Backend-181717?style=for-the-badge&logo=github&logoColor=white" alt="Backend repo" /></a>
+      <a href="https://github.com/Aadil-tai/TaskFlow-Frontend"><img src="https://img.shields.io/badge/Frontend-181717?style=for-the-badge&logo=github&logoColor=white" alt="Frontend repo" /></a>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <h3>GrainFlow India</h3>
+      <p><i>Grain trading marketplace connecting buyers and sellers</i></p>
+      <ul>
+        <li>15-table relational PostgreSQL schema supporting buyer-seller workflows and multi-role access</li>
+        <li>Secured with JWT sessions, bcrypt password hashing and middleware route protection</li>
+      </ul>
+      <img src="https://skillicons.dev/icons?i=nextjs,ts,postgres,prisma,vercel" height="32" alt="GrainFlow stack" />
+      <br/><br/>
+      <a href="https://graintradingtech.vercel.app"><img src="https://img.shields.io/badge/Live_Demo-D4A056?style=for-the-badge&logo=vercel&logoColor=white" alt="Live demo" /></a>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <h3>mini-linkedin</h3>
+      <p><i>LinkedIn-style social network with profiles, posts and search</i></p>
+      <ul>
+        <li>Next.js App Router with Supabase for auth, database and real-time updates</li>
+        <li>Rich text posts, form validation and image uploads</li>
+      </ul>
+      <img src="https://skillicons.dev/icons?i=nextjs,ts,supabase,tailwind" height="32" alt="mini-linkedin stack" />
+      <br/><br/>
+      <a href="https://github.com/Aadil-tai/mini-linkedin"><img src="https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repo" /></a>
+    </td>
+  </tr>
+</table>
 
 ### Experience
 
