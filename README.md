@@ -13,7 +13,7 @@
 <!-- Replace the src below with your own picture URL -->
 <img align="right" height="150" src="https://drive.google.com/thumbnail?id=1FJcfvBroTDq9P2e4ZOZu5_dbIsunttrx&sz=w400" alt="Aadil Tai" />
 
-<h2 align="left">Hi 👋! My name is Aadil Tai and I'm a Fullstack Developer, from Bengaluru, India.</h2>
+<h2 align="left">I'm a Fullstack Developer, from Bengaluru, India.</h2>
 
 <p align="left">
   I build scalable backends with Node.js, Express, PostgreSQL and MongoDB, ship them with Docker and CI/CD to AWS EC2, and build the frontends in React and Next.js.
