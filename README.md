@@ -77,7 +77,7 @@
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/Aadil-tai/TaskFlow-Frontend"><b>TaskFlow-Frontend</b></a><br/>
-      <sub>Frontend for the TaskFlow task management platform</sub><br/><br/>
+      <sub>Frontend for the TaskFlow task management platform · <a href="https://task-flow-frontend-snowy-six.vercel.app/login">Live demo</a></sub><br/><br/>
       <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
     </td>
     <td width="50%" valign="top">
@@ -100,6 +100,7 @@
 
 **Stack:** TypeScript, Node.js, PostgreSQL, Prisma, Docker, AWS EC2
 **Repos:** [Backend](https://github.com/Aadil-tai/TaskFlow) · [Frontend](https://github.com/Aadil-tai/TaskFlow-Frontend)
+**Live:** [task-flow-frontend-snowy-six.vercel.app](https://task-flow-frontend-snowy-six.vercel.app/login)
 
 </details>
 
