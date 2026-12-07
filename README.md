@@ -54,7 +54,7 @@
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="30" alt="docker logo" />
   <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" height="30" alt="aws logo" />
+  <img src="https://skillicons.dev/icons?i=aws" height="30" alt="aws logo" />
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="30" alt="git logo" />
 </div>
@@ -122,8 +122,10 @@ A LinkedIn-style networking app built in TypeScript.
 ### GitHub Stats
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Aadil-tai&show_icons=true&include_all_commits=true&count_private=true&theme=dracula&hide_border=false" height="150" alt="stats graph" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Aadil-tai&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=false" height="150" alt="languages graph" />
+  <img src="https://img.shields.io/github/followers/Aadil-tai?style=for-the-badge&logo=github&color=D4A056&labelColor=1a1a1a" alt="followers" />
+  <img src="https://komarev.com/ghpvc/?username=Aadil-tai&style=for-the-badge&color=D4A056&label=PROFILE+VIEWS" alt="profile views" />
+  <br/><br/>
+  <img src="https://ghchart.rshah.org/D4A056/Aadil-tai" alt="contribution graph" width="90%" />
 </div>
 
 ### Get in touch
