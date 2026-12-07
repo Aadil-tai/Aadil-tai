@@ -1,3 +1,18 @@
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:D4A056,100:1a1a1a&height=200&section=header&text=Aadil%20Tai&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Fullstack%20Developer&descAlignY=58&descSize=20" alt="header" />
+
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=D4A056&center=true&vCenter=true&width=650&lines=MERN+Stack+Developer;Building+scalable+Node.js+backends;Docker+%2B+CI%2FCD+%2B+AWS+EC2;Exploring+system+design+%26+mobile+apps" alt="Typing SVG" />
+</a>
+
+</div>
+
+<br/>
+
+<!-- Replace the src below with your own picture URL -->
+<img align="right" height="150" src="https://drive.google.com/thumbnail?id=1FJcfvBroTDq9P2e4ZOZu5_dbIsunttrx&sz=w400" alt="Aadil Tai" />
+
 <h2 align="left">Hi 👋! My name is Aadil Tai and I'm a Fullstack Developer, from Bengaluru, India.</h2>
 
 <p align="left">
@@ -6,18 +21,17 @@
   Currently exploring advanced backend architecture, system design and mobile app development.
 </p>
 
-###
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Aadil-tai&show_icons=true&include_all_commits=true&count_private=true&theme=dracula&hide_border=false" height="150" alt="stats graph" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Aadil-tai&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=false" height="150" alt="languages graph" />
+<div align="left">
+  <a href="https://www.aadiltai.com"><img src="https://img.shields.io/static/v1?message=Portfolio&logo=googlechrome&label=&color=D4A056&logoColor=white&style=for-the-badge" height="35" alt="portfolio" /></a>
+  <a href="https://linkedin.com/in/aadiltai"><img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&style=for-the-badge" height="35" alt="linkedin logo" /></a>
+  <a href="mailto:aadiltaitech@gmail.com"><img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&style=for-the-badge" height="35" alt="gmail logo" /></a>
 </div>
 
-###
+<br clear="both">
 
-<img align="right" height="150" src="https://i.imgflip.com/65efzo.gif" />
+---
 
-###
+### Tech Stack
 
 <div align="left">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="30" alt="javascript logo" />
@@ -45,18 +59,75 @@
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="30" alt="git logo" />
 </div>
 
-###
+### Projects
 
-<div align="left">
-  <a href="https://www.aadiltai.com"><img src="https://img.shields.io/static/v1?message=Portfolio&logo=googlechrome&label=&color=D4A056&logoColor=white&style=for-the-badge" height="35" alt="portfolio" /></a>
-  <a href="https://linkedin.com/in/aadiltai"><img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&style=for-the-badge" height="35" alt="linkedin logo" /></a>
-  <a href="mailto:aadiltaitech@gmail.com"><img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&style=for-the-badge" height="35" alt="gmail logo" /></a>
+<details>
+<summary><b>TaskFlow</b> &nbsp;·&nbsp; task management with role-based access</summary>
+<br/>
+
+- ADMIN and MEMBER permissions with audit-trail history for multi-tenant access
+- Dockerized API with a CI/CD pipeline that builds images and deploys to AWS EC2
+- Full workflows documented in an interactive [Swagger spec](https://api.aadiltai.com/api/docs/)
+
+**Stack:** TypeScript, Node.js, PostgreSQL, Prisma, Docker, AWS EC2
+**Repos:** [Backend](https://github.com/Aadil-tai/TaskFlow) · [Frontend](https://github.com/Aadil-tai/TaskFlow-Frontend)
+
+</details>
+
+<details>
+<summary><b>GrainFlow India</b> &nbsp;·&nbsp; grain trading marketplace</summary>
+<br/>
+
+- 15-table relational PostgreSQL schema supporting buyer-seller workflows and multi-role access
+- JWT sessions, bcrypt password hashing and middleware route protection
+
+**Stack:** Next.js, TypeScript, PostgreSQL, Prisma, NextAuth.js, Vercel
+**Live:** [graintradingtech.vercel.app](https://graintradingtech.vercel.app)
+
+</details>
+
+<details>
+<summary><b>mini-linkedin</b> &nbsp;·&nbsp; professional networking app</summary>
+<br/>
+
+A LinkedIn-style networking app built in TypeScript.
+
+**Repo:** [mini-linkedin](https://github.com/Aadil-tai/mini-linkedin)
+
+</details>
+
+### Experience
+
+<details>
+<summary><b>MERN Stack Developer</b> · BardBox Digital Growth · Jun 2025 – Jun 2026</summary>
+<br/>
+
+- Built and maintained 13+ Node.js/Express REST APIs on MongoDB powering a React admin panel
+- Integrated Razorpay payments for secure paid event registrations
+- Built a document-parsing workflow that auto-fills blog fields
+- Delivered 10+ admin features with filtered queries and Excel/PDF reports
+- Built 10+ Next.js screens with Redux Toolkit, improving SEO and page performance
+
+</details>
+
+<details>
+<summary><b>Front-End Intern</b> · Novagito (Remote) · Sep 2024 – Apr 2025</summary>
+<br/>
+
+- Built 10+ reusable React.js components with designers for client projects
+- Shipped features and fixed bugs on live projects in an Agile (Scrum) team
+
+</details>
+
+### GitHub Stats
+
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Aadil-tai&show_icons=true&include_all_commits=true&count_private=true&theme=dracula&hide_border=false" height="150" alt="stats graph" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Aadil-tai&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=false" height="150" alt="languages graph" />
 </div>
 
-###
+### Get in touch
 
-<br clear="both">
+Open to fullstack and backend roles. The quickest way to reach me is [email](mailto:aadiltaitech@gmail.com) or [LinkedIn](https://linkedin.com/in/aadiltai).
 
-<img src="https://raw.githubusercontent.com/Aadil-tai/Aadil-tai/output/github-snake-dark.svg" alt="Snake animation" />
-
-###
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1a1a,100:D4A056&height=100&section=footer" alt="footer" width="100%" />
