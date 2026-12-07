@@ -13,7 +13,7 @@
 <!-- Replace the src below with your own picture URL -->
 <img align="right" height="150" src="https://drive.google.com/thumbnail?id=1FJcfvBroTDq9P2e4ZOZu5_dbIsunttrx&sz=w400" alt="Aadil Tai" />
 
-<h2 align="left">I'm a Fullstack Developer, from Bengaluru, India.</h2>
+<h2 align="left">Hi 👋! My name is Aadil Tai and I'm a Fullstack Developer, from Bengaluru, India.</h2>
 
 <p align="left">
   I build scalable backends with Node.js, Express, PostgreSQL and MongoDB, ship them with Docker and CI/CD to AWS EC2, and build the frontends in React and Next.js.
@@ -64,25 +64,32 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/BardBox/bizcivitas-performance-marketing"><b>BardBox/bizcivitas-performance-marketing</b></a><br/>
-      <sub>Work at BardBox Digital Growth</sub><br/><br/>
+      <a href="https://github.com/Aadil-tai/TaskFlow"><b>TaskFlow</b></a><br/>
+      <sub>TaskFlow backend: role-based task management API</sub><br/><br/>
       <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
     </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/BardBox/Taskops-v2.0"><b>BardBox/Taskops-v2.0</b></a><br/>
-      <sub>Task management app (React, Vite, Tailwind, Supabase)</sub><br/><br/>
-      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-    </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/Aadil-tai/TaskFlow-Frontend"><b>TaskFlow-Frontend</b></a><br/>
       <sub>Frontend for the TaskFlow task management platform · <a href="https://task-flow-frontend-snowy-six.vercel.app/login">Live demo</a></sub><br/><br/>
       <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/Aadil-tai/mini-linkedin"><b>mini-linkedin</b></a><br/>
       <sub>LinkedIn-style social network (Next.js, Supabase)</sub><br/><br/>
+      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Aadil-tai/networking-platform-frontend"><b>networking-platform-frontend</b></a><br/>
+      <sub>Frontend for a networking platform</sub><br/><br/>
+      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <a href="https://gitlab.com/Aadil-tai/graintradingtech"><b>graintradingtech</b></a> &nbsp;<img src="https://img.shields.io/badge/GitLab-FC6D26?style=flat-square&logo=gitlab&logoColor=white" alt="GitLab" /><br/>
+      <sub>GrainFlow India: grain trading marketplace (Next.js, Prisma, PostgreSQL) · <a href="https://graintradingtech.vercel.app">Live demo</a></sub><br/><br/>
       <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
     </td>
   </tr>
@@ -119,6 +126,7 @@
       <img src="https://skillicons.dev/icons?i=nextjs,ts,postgres,prisma,vercel" height="32" alt="GrainFlow stack" />
       <br/><br/>
       <a href="https://graintradingtech.vercel.app"><img src="https://img.shields.io/badge/Live_Demo-D4A056?style=for-the-badge&logo=vercel&logoColor=white" alt="Live demo" /></a>
+      <a href="https://gitlab.com/Aadil-tai/graintradingtech"><img src="https://img.shields.io/badge/GitLab-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white" alt="GitLab repo" /></a>
     </td>
   </tr>
   <tr>
